@@ -12,6 +12,8 @@ import os
 from pathlib import Path
 from .backend import routers, database
 
+import utils.transport
+import utils.session
 # Initialize web host
 app = FastAPI(
     title="Mergington High School API",
